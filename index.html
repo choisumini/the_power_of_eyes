@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>THE POWER OF EYES</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="site">
+    <!-- 스크롤 인터랙션: 이 영역 내부에서만 작동 -->
+    <section class="scroll-story" aria-label="눈의 힘 소개 스크롤 스토리">
+      <div class="sticky-screen">
+        <!-- 움직이는 화면: 기존 콘텐츠는 그대로 유지 -->
+        <div class="story-panels">
+          <section class="panel gallery-panel" aria-label="눈의 상징 이미지 모음">
+      <div class="eye-grid">
+        <div class="eye-item"><img src="images/1.png" alt="나자르 본주"></div>
+        <div class="eye-item"><img src="images/2.png" alt="오호 데 디오스"></div>
+        <div class="eye-item"><img src="images/3.png" alt="호루스의 눈"></div>
+        <div class="eye-item"><img src="images/4.png" alt="섭리의 눈"></div>
+        <div class="eye-item"><img src="images/5.png" alt="아르고스의 눈"></div>
+        <div class="eye-item"><img src="images/6.png" alt="메두사의 얼굴"></div>
+      </div>
+    </section>
+
+          <!-- 두 번째 화면: 프로젝트 소개 및 분류 -->
+          <section class="panel intro-panel" aria-labelledby="intro-title">
+      <div class="intro-content">
+        <img class="intro-eye intro-eye-left" src="images2/eye.png" alt="">
+        <img class="intro-eye intro-eye-right" src="images2/eye.png" alt="">
+        <h1 id="intro-title">THE POWER OF EYES</h1>
+        <h2>눈에는 어떤 힘이 깃들어 있는가?</h2>
+        <p class="intro-description">
+          세계 각지의 신화와 설화에서 눈은 서로 다른 힘을 지닌다. 어떤 눈은 누군가를 보호하고,<br>
+          어떤 눈은 모든 것을 감시하며, 또 다른 눈은 바라보는 대상을 파괴한다.<br>
+          동일한 ‘눈’이라는 형태에 부여된 다양한 상징과 의미를 살펴본다.
+        </p>
+        <nav class="category-nav" aria-label="눈의 상징 분류">
+          <a href="#protection">PROTECTION</a>
+          <a href="#surveillance" data-next="surveillance">SURVEILLANCE</a>
+          <a href="#destruction" data-next="destruction">DESTRUCTION</a>
+        </nav>
+      </div>
+          </section>
+        </div>
+        <!-- 두 화면에 공통으로 고정되는 장식 및 헤더 -->
+        <div class="story-overlay">
+      <!-- 스크롤 중에도 고정되는 검정 상단 바: 장식과 헤더 아래 -->
+      <div class="fixed-top-bar" aria-hidden="true"></div>
+      <div class="ornaments" aria-hidden="true">
+        <img class="ornament corner top-left" src="images/left.png" alt="">
+        <img class="ornament corner top-right" src="images/right.png" alt="">
+        <img class="ornament corner bottom-left" src="images/leftb.png" alt="">
+        <img class="ornament corner bottom-right" src="images/rightb.png" alt="">
+        <img class="ornament center" src="images/center.png" alt="">
+        <img class="ornament pattern pattern-left" src="images/graphic.png" alt="">
+        <img class="ornament pattern pattern-right" src="images/graphic.png" alt="">
+      </div>
+      <header class="panel-header"><span>THE POWER OF EYES</span></header>
+        </div>
+      </div>
+    </section>
+    <!-- 03–04. 공통 인터랙션 그룹: 이후 그룹도 이 구조를 복제 -->
+<section class="scroll-story detail-story" id="protection" hidden style="--story-length: 200vh" data-start="0" data-end="1">
+  <div class="sticky-screen">
+    <div class="story-panels">
+<section class="panel nazar-panel crop-gallery" aria-label="나자르 본주 시선 이미지">
+<nav class="nazar-nav" aria-label="눈의 상징 분류"><button class="nazar-button nazar-active" type="button">PROTECTION</button><button class="nazar-button" type="button" data-next="surveillance">SURVEILLANCE</button><button class="nazar-button" type="button" data-next="destruction">DESTRUCTION</button></nav>
+<button class="nazar-button nazar-intro" type="button">INTRO</button>
+<div class="nazar-backdrop"></div>
+<div class="nazar-photo" style="--x:336;--y:334;--w:176;--h:213"><img src="images/1-1.png" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images/1-1c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.00s"></div>
+<div class="nazar-photo" style="--x:551;--y:334;--w:222;--h:213"><img src="images/1-2.png" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images/1-2c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.15s"></div>
+<div class="nazar-photo" style="--x:301;--y:585;--w:260;--h:282"><img src="images/1-3.png" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images/1-3c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.30s"></div>
+<div class="nazar-photo" style="--x:596;--y:577;--w:220;--h:266"><img src="images/1-4.png" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images/1-4c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.45s"></div>
+<div class="nazar-photo" style="--x:1157;--y:359;--w:215;--h:263"><img src="images/1-5.png" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images/1-5c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.60s"></div>
+<div class="nazar-photo" style="--x:1410;--y:393;--w:290;--h:196"><img src="images/1-6.png" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images/1-6c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.75s"></div>
+<div class="nazar-photo" style="--x:1123;--y:660;--w:287;--h:202"><img src="images/1-7.png" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images/1-7c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.90s"></div>
+<div class="nazar-photo" style="--x:1446;--y:626;--w:227;--h:230"><img src="images/1-8.png" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images/1-8c.jpg" alt="" aria-hidden="true" style="--crop-delay:1.05s"></div>
+<div class="nazar-photo crop-trigger" role="button" tabindex="0" aria-label="크롭 이미지 전환" aria-pressed="false" style="--x:771;--y:334;--w:427;--h:427"><img src="images/1.png" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"></div>
+<p class="nazar-caption"><strong>01</strong> 누군가를 보호하는 눈</p>
+</section>
+<section class="panel nazar-panel nazar-detail" aria-labelledby="nazar-title">
+<h2 id="nazar-title"><span>나자르 본주</span> Nazar Boncuğu</h2>
+<div class="nazar-photo" style="--x:331;--y:387;--w:323;--h:183"><img src="images/1-9.png" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"></div>
+<div class="nazar-photo" style="--x:692;--y:387;--w:287;--h:215"><img src="images/1-10.png" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"></div>
+<div class="nazar-photo" style="--x:230;--y:609;--w:181;--h:232"><img src="images/1-11.png" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"></div>
+<div class="nazar-photo" style="--x:449;--y:609;--w:209;--h:232"><img src="images/1-12.png" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"></div>
+<div class="nazar-photo" style="--x:696;--y:640;--w:283;--h:201"><img src="images/1-13.png" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"></div>
+<div class="nazar-description"><p>나자르 본주는 튀르키예를 비롯한 중동과 지중해 지역에서 전해 내려오는 눈 모양의 부적으로, 고대 메소포타미아, 이집트, 그리스 등지에 존재했던 ‘악한 시선(Evil Eye)’에 대한 믿음에서 비롯되었다.</p>
+<p>사람들은 타인의 질투나 악의가 담긴 시선이 불운과 질병을 가져온다고 믿었으며, 이를 막기 위해 악한 눈을 형상화한 부적을 사용했다. 나자르 본주는 악한 시선을 또 다른 눈으로 맞서 물리치거나 흡수하여 사람들을 보호하고 행운과 안녕을 가져다준다고 여겨진다. 특히 구슬이 깨지면 불행을 대신 막아 제 역할을 다한 것으로 해석하기도 한다.</p>
+<p>오늘날에도 튀르키예에서는 현관이나 창가에 걸어두거나 목걸이, 팔찌 등의 장신구로 지니고 다니며, 출산이나 결혼 등의 기념일에 행복과 안녕을 기원하는 선물로 활용된다.</p></div>
+<p class="nazar-caption"><strong>01</strong> 누군가를 보호하는 눈</p>
+<button class="nazar-button nazar-next" type="button" data-next="ojo-de-dios">NEXT</button>
+</section>
+    </div>
+    <div class="story-overlay">
+      <!-- 스크롤 중에도 고정되는 검정 상단 바: 장식과 헤더 아래 -->
+      <div class="fixed-top-bar" aria-hidden="true"></div>
+      <div class="ornaments" aria-hidden="true">
+        <img class="ornament corner top-left" src="images/left.png" alt="">
+        <img class="ornament corner top-right" src="images/right.png" alt="">
+        <img class="ornament corner bottom-left" src="images/leftb.png" alt="">
+        <img class="ornament corner bottom-right" src="images/rightb.png" alt="">
+        <img class="ornament center" src="images/center.png" alt="">
+        <img class="ornament pattern pattern-left" src="images/graphic.png" alt="">
+        <img class="ornament pattern pattern-right" src="images/graphic.png" alt="">
+      </div>
+      <header class="panel-header"><span>THE POWER OF EYES</span></header>
+        </div>
+  </div>
+</section>
+    <!-- 05–06. 신의 눈 -->
+<section class="scroll-story detail-story" id="ojo-de-dios" hidden style="--story-length: 200vh" data-start="0" data-end="1">
+  <div class="sticky-screen">
+    <div class="story-panels">
+<section class="panel nazar-panel crop-gallery" aria-label="신의 눈 시선 이미지">
+<nav class="nazar-nav" aria-label="눈의 상징 분류"><button class="nazar-button nazar-active" type="button" data-next="protection">PROTECTION</button><button class="nazar-button" type="button" data-next="surveillance">SURVEILLANCE</button><button class="nazar-button" type="button" data-next="destruction">DESTRUCTION</button></nav>
+<button class="nazar-button nazar-intro" type="button">INTRO</button>
+<div class="nazar-backdrop"></div>
+<div class="nazar-photo" style="--x:336;--y:334;--w:176;--h:213"><img src="images/2-1.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images/2-1c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.00s"></div>
+<div class="nazar-photo" style="--x:551;--y:334;--w:222;--h:213"><img src="images/2-2.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images/2-2c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.15s"></div>
+<div class="nazar-photo" style="--x:301;--y:585;--w:260;--h:282"><img src="images/2-3.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images/2-3c.png" alt="" aria-hidden="true" style="--crop-delay:0.30s"></div>
+<div class="nazar-photo" style="--x:596;--y:577;--w:220;--h:266"><img src="images/2-4.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images/2-4c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.45s"></div>
+<div class="nazar-photo" style="--x:1157;--y:359;--w:215;--h:263"><img src="images/2-5.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images/2-5c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.60s"></div>
+<div class="nazar-photo" style="--x:1410;--y:393;--w:290;--h:196"><img src="images/2-6.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images/2-6c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.75s"></div>
+<div class="nazar-photo" style="--x:1123;--y:660;--w:287;--h:202"><img src="images/2-7.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images/2-7c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.90s"></div>
+<div class="nazar-photo" style="--x:1446;--y:626;--w:227;--h:230"><img src="images/2-8.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images/2-8c.jpg" alt="" aria-hidden="true" style="--crop-delay:1.05s"></div>
+<div class="nazar-photo crop-trigger" role="button" tabindex="0" aria-label="크롭 이미지 전환" aria-pressed="false" style="--x:771;--y:334;--w:427;--h:427"><img src="images/2.png" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"></div>
+<p class="nazar-caption"><strong>01</strong> 누군가를 보호하는 눈</p>
+</section>
+<section class="panel nazar-panel nazar-detail" aria-labelledby="ojo-title">
+<h2 id="ojo-title"><span lang="ko">신의 눈</span> Ojo de Dios</h2>
+<div class="nazar-photo" style="--x:360;--y:387;--w:323;--h:183"><img src="images/2-9.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"></div>
+<div class="nazar-photo" style="--x:721;--y:387;--w:287;--h:215"><img src="images/2-10.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"></div>
+<div class="nazar-photo" style="--x:259;--y:609;--w:181;--h:232"><img src="images/2-11.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"></div>
+<div class="nazar-photo" style="--x:478;--y:609;--w:209;--h:232"><img src="images/2-12.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"></div>
+<div class="nazar-photo" style="--x:733;--y:642;--w:283;--h:201"><img src="images/2-13.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"></div>
+<div class="nazar-description"><p>신의 눈(Ojo de Dios)은 멕시코 원주민인 우이촐족(Huichol)의 전통에서 유래한 부적으로, 나무 막대를 십자 형태로 교차시킨 뒤 여러 색의 실을 감아 만든다.</p>
+<p>중심부의 눈은 신의 시선과 통찰력을 상징하며, 네 가지 방향으로 뻗은 막대는 자연의 네 가지 요소인 흙, 불, 공기, 물을 의미한다. 우이촐족은 신의 눈이 인간의 눈으로 볼 수 없는 것까지 바라보며 악한 기운으로부터 사람들을 보호한다고 믿었다. 특히 아이가 태어나면 아버지가 첫 번째 눈을 만들고, 아이가 다섯 살이 될 때까지 매년 실을 한 겹씩 추가하며 신의 보호와 안녕을 기원하는 전통이 있다.</p>
+<p>오늘날에는 멕시코와 미국 남서부 지역에서 가정의 창문이나 나무 등에 걸어두는 장식품이자 행운과 보호를 상징하는 공예품으로 널리 활용된다.</p></div>
+<p class="nazar-caption"><strong>01</strong> 누군가를 보호하는 눈</p>
+<button class="nazar-button nazar-next" type="button" data-next="horus">NEXT</button>
+</section>
+    </div>
+    <div class="story-overlay">
+      <!-- 스크롤 중에도 고정되는 검정 상단 바: 장식과 헤더 아래 -->
+      <div class="fixed-top-bar" aria-hidden="true"></div>
+      <div class="ornaments" aria-hidden="true">
+        <img class="ornament corner top-left" src="images/left.png" alt="">
+        <img class="ornament corner top-right" src="images/right.png" alt="">
+        <img class="ornament corner bottom-left" src="images/leftb.png" alt="">
+        <img class="ornament corner bottom-right" src="images/rightb.png" alt="">
+        <img class="ornament center" src="images/center.png" alt="">
+        <img class="ornament pattern pattern-left" src="images/graphic.png" alt="">
+        <img class="ornament pattern pattern-right" src="images/graphic.png" alt="">
+      </div>
+      <header class="panel-header"><span>THE POWER OF EYES</span></header>
+        </div>
+  </div>
+</section>
+<section class="scroll-story detail-story" id="horus" hidden style="--story-length: 200vh" data-start="0" data-end="1">
+  <div class="sticky-screen">
+    <div class="story-panels">
+<section class="panel nazar-panel crop-gallery" aria-label="호루스의 눈 시선 이미지">
+<nav class="nazar-nav" aria-label="눈의 상징 분류"><button class="nazar-button nazar-active" type="button" data-next="protection">PROTECTION</button><button class="nazar-button" type="button" data-next="surveillance">SURVEILLANCE</button><button class="nazar-button" type="button" data-next="destruction">DESTRUCTION</button></nav>
+<button class="nazar-button nazar-intro" type="button">INTRO</button>
+<div class="nazar-backdrop"></div>
+<div class="nazar-photo" style="--x:336;--y:334;--w:176;--h:213"><img src="images/3-1.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images/3-1c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.00s"></div>
+<div class="nazar-photo" style="--x:551;--y:334;--w:222;--h:213"><img src="images/3-2.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images/3-2c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.15s"></div>
+<div class="nazar-photo" style="--x:301;--y:585;--w:260;--h:282"><img src="images/3-3.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images/3-3c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.30s"></div>
+<div class="nazar-photo" style="--x:596;--y:577;--w:220;--h:266"><img src="images/3-4.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images/3-4c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.45s"></div>
+<div class="nazar-photo" style="--x:1157;--y:359;--w:215;--h:263"><img src="images/3-5.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images/3-5c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.60s"></div>
+<div class="nazar-photo" style="--x:1410;--y:393;--w:290;--h:196"><img src="images/3-6.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images/3-6c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.75s"></div>
+<div class="nazar-photo" style="--x:1123;--y:660;--w:287;--h:202"><img src="images/3-7.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images/3-7c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.90s"></div>
+<div class="nazar-photo" style="--x:1446;--y:626;--w:227;--h:230"><img src="images/3-8.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images/3-8c.jpg" alt="" aria-hidden="true" style="--crop-delay:1.05s"></div>
+<div class="nazar-photo crop-trigger" role="button" tabindex="0" aria-label="크롭 이미지 전환" aria-pressed="false" style="--x:771;--y:334;--w:427;--h:427"><img src="images/33.png" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"></div>
+<p class="nazar-caption"><strong>01</strong> 누군가를 보호하는 눈</p>
+</section>
+<section class="panel nazar-panel nazar-detail" aria-labelledby="horus-title">
+<h2 id="horus-title"><span lang="ko">호루스의 눈</span> Eye of Horus</h2>
+<div class="nazar-photo" style="--x:360;--y:387;--w:323;--h:183"><img src="images/3-9.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"></div>
+<div class="nazar-photo" style="--x:731;--y:387;--w:287;--h:215"><img src="images/3-10.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"></div>
+<div class="nazar-photo" style="--x:270;--y:609;--w:181;--h:232"><img src="images/3-11.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"></div>
+<div class="nazar-photo" style="--x:478;--y:609;--w:209;--h:232"><img src="images/3-12.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"></div>
+<div class="nazar-photo" style="--x:731;--y:642;--w:283;--h:201"><img src="images/3-13.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"></div>
+<div class="nazar-description"><p>호루스의 눈(Eye of Horus)은 고대 이집트에서 보호와 치유, 왕권을 상징하는 신성한 부적이다. 이집트 신화에서 호루스는 세트와의 왕위 쟁탈전에서 눈을 잃었으나 지혜와 달의 신인 토트에 의해 눈을 회복하였으며, 이러한 이야기에서 호루스의 눈은 치유와 회복의 힘을 상징하게 되었다.</p><p>고대 이집트인들은 호루스가 파라오와 왕권을 수호하고, 그의 눈이 악한 기운과 질병으로부터 사람들을 보호한다고 믿었다. 이에 따라 호루스의 눈은 장신구와 부적으로 제작되었으며, 죽은 자의 안녕을 기원하기 위해 미라에 착용시키거나 항해의 안전을 위해 뱃머리에 그려 넣기도 했다.</p><p>오늘날에도 보호와 건강, 행운을 상징하며 장신구, 타투, 미술 작품 등의 다양한 형태로 활용된다.</p></div>
+<p class="nazar-caption"><strong>01</strong> 누군가를 보호하는 눈</p>
+
+</section>
+    </div>
+    <div class="story-overlay">
+      <!-- 스크롤 중에도 고정되는 검정 상단 바: 장식과 헤더 아래 -->
+      <div class="fixed-top-bar" aria-hidden="true"></div>
+      <div class="ornaments" aria-hidden="true">
+        <img class="ornament corner top-left" src="images/left.png" alt="">
+        <img class="ornament corner top-right" src="images/right.png" alt="">
+        <img class="ornament corner bottom-left" src="images/leftb.png" alt="">
+        <img class="ornament corner bottom-right" src="images/rightb.png" alt="">
+        <img class="ornament center" src="images/center.png" alt="">
+        <img class="ornament pattern pattern-left" src="images/graphic.png" alt="">
+        <img class="ornament pattern pattern-right" src="images/graphic.png" alt="">
+      </div>
+      <header class="panel-header"><span>THE POWER OF EYES</span></header>
+        </div>
+  </div>
+</section>
+<section class="scroll-story detail-story" id="surveillance" hidden style="--story-length: 200vh" data-start="0" data-end="1">
+  <div class="sticky-screen">
+    <div class="story-panels">
+<section class="panel nazar-panel crop-gallery" aria-label="섭리의 눈 시선 이미지">
+<nav class="nazar-nav" aria-label="눈의 상징 분류"><button class="nazar-button" type="button" data-next="protection">PROTECTION</button><button class="nazar-button nazar-active" type="button" data-next="surveillance">SURVEILLANCE</button><button class="nazar-button" type="button" data-next="destruction">DESTRUCTION</button></nav>
+<button class="nazar-button nazar-intro" type="button">INTRO</button>
+<div class="nazar-backdrop"></div>
+<div class="nazar-photo" style="--x:336;--y:334;--w:176;--h:213"><img src="images/4-1.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images/4-1c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.00s"></div>
+<div class="nazar-photo" style="--x:551;--y:334;--w:222;--h:213"><img src="images/4-2.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images/4-2c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.15s"></div>
+<div class="nazar-photo" style="--x:301;--y:585;--w:260;--h:282"><img src="images/4-3.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images/4-3c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.30s"></div>
+<div class="nazar-photo" style="--x:596;--y:577;--w:220;--h:266"><img src="images/4-4.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images/4-4c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.45s"></div>
+<div class="nazar-photo" style="--x:1157;--y:359;--w:215;--h:263"><img src="images/4-5.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images/4-5c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.60s"></div>
+<div class="nazar-photo" style="--x:1410;--y:393;--w:290;--h:196"><img src="images/4-6.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images/4-6c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.75s"></div>
+<div class="nazar-photo" style="--x:1123;--y:660;--w:287;--h:202"><img src="images/4-7.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images/4-7c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.90s"></div>
+<div class="nazar-photo" style="--x:1446;--y:626;--w:227;--h:230"><img src="images/4-8.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images/4-8c.jpg" alt="" aria-hidden="true" style="--crop-delay:1.05s"></div>
+<div class="nazar-photo crop-trigger" role="button" tabindex="0" aria-label="크롭 이미지 전환" aria-pressed="false" style="--x:771;--y:334;--w:427;--h:427"><img src="images/44.png" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"></div>
+<p class="nazar-caption"><strong>02</strong> 누군가를 감시하는 눈</p>
+</section>
+<section class="panel nazar-panel nazar-detail" aria-labelledby="surveillance-title">
+<h2 id="surveillance-title"><span lang="ko">섭리의 눈</span> Eye of Providence</h2>
+<div class="nazar-photo" style="--x:360;--y:387;--w:323;--h:183"><img src="images/4-9.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"></div>
+<div class="nazar-photo" style="--x:720;--y:387;--w:287;--h:215"><img src="images/4-10.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"></div>
+<div class="nazar-photo" style="--x:270;--y:609;--w:181;--h:232"><img src="images/4-11.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"></div>
+<div class="nazar-photo" style="--x:478;--y:609;--w:209;--h:232"><img src="images/4-12.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"></div>
+<div class="nazar-photo" style="--x:725;--y:642;--w:283;--h:201"><img src="images/4-13.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"></div>
+<div class="nazar-description"><p>섭리의 눈(Eye of Providence)은 그리스도교 문화에서 신의 섭리와 모든 것을 바라보는 신의 시선을 상징하는 도안으로, 주로 삼각형 안쪽에 눈이 위치하고 그 주위를 빛이 둘러싸는 형태로 나타난다.</p><p>신의 모습을 직접적으로 묘사하는 것을 조심스럽게 여겼던 그리스도교에서는 성부의 존재를 나타내기 위해 눈, 삼각형, 빛과 같은 상징적 형태를 사용했다. 삼각형은 성부, 성자, 성령의 삼위일체를 의미하며, 그 안의 눈은 신이 세상의 모든 것을 바라보고 관장한다는 믿음을 담고 있다.</p><p>이러한 의미에서 섭리의 눈은 종교 회화와 교회 건축의 장식 요소로서 사용되었으며, 현대에는 종교적 맥락을 넘어 미국의 1달러 화폐 뒷면이나 대중 매체 등에서도 찾아볼 수 있다.</p></div>
+<p class="nazar-caption"><strong>02</strong> 누군가를 감시하는 눈</p>
+<button class="nazar-button nazar-next" type="button" data-next="argus">NEXT</button>
+</section>
+    </div>
+    <div class="story-overlay">
+      <!-- 스크롤 중에도 고정되는 검정 상단 바: 장식과 헤더 아래 -->
+      <div class="fixed-top-bar" aria-hidden="true"></div>
+      <div class="ornaments" aria-hidden="true">
+        <img class="ornament corner top-left" src="images/left.png" alt="">
+        <img class="ornament corner top-right" src="images/right.png" alt="">
+        <img class="ornament corner bottom-left" src="images/leftb.png" alt="">
+        <img class="ornament corner bottom-right" src="images/rightb.png" alt="">
+        <img class="ornament center" src="images/center.png" alt="">
+        <img class="ornament pattern pattern-left" src="images/graphic.png" alt="">
+        <img class="ornament pattern pattern-right" src="images/graphic.png" alt="">
+      </div>
+      <header class="panel-header"><span>THE POWER OF EYES</span></header>
+        </div>
+  </div>
+</section>
+
+<section class="scroll-story detail-story" id="argus" hidden style="--story-length: 200vh" data-start="0" data-end="1">
+  <div class="sticky-screen">
+    <div class="story-panels">
+<section class="panel nazar-panel crop-gallery" aria-label="아르고스의 백 개의 눈 시선 이미지">
+<nav class="nazar-nav" aria-label="눈의 상징 분류"><button class="nazar-button" type="button" data-next="protection">PROTECTION</button><button class="nazar-button nazar-active" type="button" data-next="surveillance">SURVEILLANCE</button><button class="nazar-button" type="button" data-next="destruction">DESTRUCTION</button></nav>
+<button class="nazar-button nazar-intro" type="button">INTRO</button>
+<div class="nazar-backdrop"></div>
+<div class="nazar-photo" style="--x:336;--y:334;--w:176;--h:213"><img src="images2/5-1.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images2/5-1c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.00s"></div>
+<div class="nazar-photo" style="--x:551;--y:334;--w:222;--h:213"><img src="images2/5-2.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images2/5-2c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.15s"></div>
+<div class="nazar-photo" style="--x:301;--y:585;--w:260;--h:282"><img src="images2/5-3.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images2/5-3c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.30s"></div>
+<div class="nazar-photo" style="--x:596;--y:577;--w:220;--h:266"><img src="images2/5-4.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images2/5-4c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.45s"></div>
+<div class="nazar-photo" style="--x:1157;--y:359;--w:215;--h:263"><img src="images2/5-5.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images2/5-5c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.60s"></div>
+<div class="nazar-photo" style="--x:1410;--y:393;--w:290;--h:196"><img src="images2/5-6.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images2/5-6c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.75s"></div>
+<div class="nazar-photo" style="--x:1123;--y:660;--w:287;--h:202"><img src="images2/5-7.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images2/5-7c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.90s"></div>
+<div class="nazar-photo" style="--x:1446;--y:626;--w:227;--h:230"><img src="images2/5-8.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images2/5-8c.jpg" alt="" aria-hidden="true" style="--crop-delay:1.05s"></div>
+<div class="nazar-photo crop-trigger" role="button" tabindex="0" aria-label="크롭 이미지 전환" aria-pressed="false" style="--x:771;--y:406;--w:340;--h:340"><img src="images2/55.png" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"></div>
+<p class="nazar-caption"><strong>02</strong> 누군가를 감시하는 눈</p>
+</section>
+<section class="panel nazar-panel nazar-detail" aria-labelledby="argus-title">
+<h2 id="argus-title"><span lang="ko">아르고스의 백 개의 눈</span></h2>
+<div class="nazar-photo" style="--x:360;--y:387;--w:323;--h:183"><img src="images2/5-9.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"></div>
+<div class="nazar-photo" style="--x:720;--y:387;--w:287;--h:215"><img src="images2/5-10.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"></div>
+<div class="nazar-photo" style="--x:270;--y:609;--w:181;--h:232"><img src="images2/5-11.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"></div>
+<div class="nazar-photo" style="--x:478;--y:609;--w:209;--h:232"><img src="images2/5-12.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"></div>
+<div class="nazar-photo" style="--x:725;--y:642;--w:283;--h:201"><img src="images2/5-13.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"></div>
+<div class="nazar-description"><p>아르고스(Argus Panoptes)는 고대 그리스 신화에 등장하는 백 개의 눈을 지닌 거인으로, ‘모든 것을 보는 자’라는 별칭을 가지고 있다. 아르고스의 눈은 번갈아 휴식을 취하기 때문에 잠을 잘 때에도 일부가 깨어 있어 끊임없이 주변을 감시할 수 있었다.</p><p>헤라는 이러한 능력을 지닌 아르고스에게 암소로 변한 이오를 감시하라 명령했으나, 그는 제우스가 보낸 헤르메스에 의해 죽음을 맞이했다. 이후, 헤라는 아르고스의 죽음을 애도하며 그의 눈을 자신의 상징인 공작의 깃털에 옮겨 놓았다고 전해진다. 이렇듯 신화에서 아르고스의 백 개의 눈은 끊임없는 감시와 경계를 상징한다.</p><p>오늘날에도 아르고스의 이름은 감시 및 보안 시스템에 사용되거나, 눈과 유사한 무늬를 지닌 동물의 학명에 활용되고 있다.</p></div>
+<p class="nazar-caption"><strong>02</strong> 누군가를 감시하는 눈</p>
+
+</section>
+    </div>
+    <div class="story-overlay">
+      <!-- 스크롤 중에도 고정되는 검정 상단 바: 장식과 헤더 아래 -->
+      <div class="fixed-top-bar" aria-hidden="true"></div>
+      <div class="ornaments" aria-hidden="true">
+        <img class="ornament corner top-left" src="images/left.png" alt="">
+        <img class="ornament corner top-right" src="images/right.png" alt="">
+        <img class="ornament corner bottom-left" src="images/leftb.png" alt="">
+        <img class="ornament corner bottom-right" src="images/rightb.png" alt="">
+        <img class="ornament center" src="images/center.png" alt="">
+        <img class="ornament pattern pattern-left" src="images/graphic.png" alt="">
+        <img class="ornament pattern pattern-right" src="images/graphic.png" alt="">
+      </div>
+      <header class="panel-header"><span>THE POWER OF EYES</span></header>
+        </div>
+  </div>
+</section>
+<section class="scroll-story detail-story" id="destruction" hidden style="--story-length: 200vh" data-start="0" data-end="1">
+  <div class="sticky-screen">
+    <div class="story-panels">
+<section class="panel nazar-panel crop-gallery" aria-label="메두사의 눈 시선 이미지">
+<nav class="nazar-nav" aria-label="눈의 상징 분류"><button class="nazar-button" type="button" data-next="protection">PROTECTION</button><button class="nazar-button" type="button" data-next="surveillance">SURVEILLANCE</button><button class="nazar-button nazar-active" type="button" data-next="destruction">DESTRUCTION</button></nav>
+<button class="nazar-button nazar-intro" type="button">INTRO</button>
+<div class="nazar-backdrop"></div>
+<div class="nazar-photo" style="--x:336;--y:334;--w:176;--h:213"><img src="images2/6-1.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images2/6-1c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.00s"></div>
+<div class="nazar-photo" style="--x:551;--y:334;--w:222;--h:213"><img src="images2/6-2.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images2/6-2c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.15s"></div>
+<div class="nazar-photo" style="--x:301;--y:585;--w:260;--h:282"><img src="images2/6-3.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images2/6-3c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.30s"></div>
+<div class="nazar-photo" style="--x:596;--y:577;--w:220;--h:266"><img src="images2/6-4.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images2/6-4c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.45s"></div>
+<div class="nazar-photo" style="--x:1157;--y:359;--w:215;--h:263"><img src="images2/6-5.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images2/6-5c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.60s"></div>
+<div class="nazar-photo" style="--x:1410;--y:393;--w:290;--h:196"><img src="images2/6-6.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images2/6-6c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.75s"></div>
+<div class="nazar-photo" style="--x:1123;--y:660;--w:287;--h:202"><img src="images2/6-7.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images2/6-7c.jpg" alt="" aria-hidden="true" style="--crop-delay:0.90s"></div>
+<div class="nazar-photo" style="--x:1446;--y:626;--w:227;--h:230"><img src="images2/6-8.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"><img class="crop-overlay" src="images2/6-8c.jpg" alt="" aria-hidden="true" style="--crop-delay:1.05s"></div>
+<div class="nazar-photo crop-trigger" role="button" tabindex="0" aria-label="크롭 이미지 전환" aria-pressed="false" style="--x:771;--y:363;--w:384;--h:384"><img src="images2/66.png" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"></div>
+<p class="nazar-caption"><strong>03</strong> 누군가를 파괴하는 눈</p>
+</section>
+<section class="panel nazar-panel nazar-detail" aria-labelledby="destruction-title">
+<h2 id="destruction-title"><span lang="ko">메두사의 눈</span> Medusa</h2>
+<div class="nazar-photo" style="--x:360;--y:387;--w:323;--h:183"><img src="images2/6-9.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"></div>
+<div class="nazar-photo" style="--x:720;--y:387;--w:287;--h:215"><img src="images2/6-10.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"></div>
+<div class="nazar-photo" style="--x:270;--y:609;--w:181;--h:232"><img src="images2/6-11.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"></div>
+<div class="nazar-photo" style="--x:478;--y:609;--w:209;--h:232"><img src="images2/6-12.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"></div>
+<div class="nazar-photo" style="--x:725;--y:642;--w:283;--h:201"><img src="images2/6-13.jpg" alt="" style="width:100%;height:100%;left:0;top:0;object-fit:contain"></div>
+<div class="nazar-description"><p>메두사(Medusa)는 고대 그리스 신화에 등장하는 고르곤 세 자매 중 한 명으로, 머리카락이 뱀으로 이루어져 자신의 모습을 바라보는 사람을 돌로 만드는 능력을 지녔다.</p><p>메두사의 눈은 그 시선만으로 상대를 무력화할 수 있다는 점에서 공포와 파괴의 힘을 상징한다. 메두사는 결국 페르세우스에 의해 목이 잘려 죽음을 맞이했으나, 잘린 머리에도 사람을 돌로 만드는 능력이 남아 있었다. 이후 그녀의 머리는 아테나에게 바쳐져 방패 아이기스에 장식되었으며, 파괴적인 힘은 적을 위협하고 물리치는 수단으로 활용되었다.</p><p>오늘날에도 메두사는 공포와 강력한 힘을 상징하며 미술, 영화, 패션 등 다양한 분야에서 활용되고 있다.</p></div>
+<p class="nazar-caption"><strong>03</strong> 누군가를 파괴하는 눈</p>
+
+</section>
+    </div>
+    <div class="story-overlay">
+      <!-- 스크롤 중에도 고정되는 검정 상단 바: 장식과 헤더 아래 -->
+      <div class="fixed-top-bar" aria-hidden="true"></div>
+      <div class="ornaments" aria-hidden="true">
+        <img class="ornament corner top-left" src="images/left.png" alt="">
+        <img class="ornament corner top-right" src="images/right.png" alt="">
+        <img class="ornament corner bottom-left" src="images/leftb.png" alt="">
+        <img class="ornament corner bottom-right" src="images/rightb.png" alt="">
+        <img class="ornament center" src="images/center.png" alt="">
+        <img class="ornament pattern pattern-left" src="images/graphic.png" alt="">
+        <img class="ornament pattern pattern-right" src="images/graphic.png" alt="">
+      </div>
+      <header class="panel-header"><span>THE POWER OF EYES</span></header>
+        </div>
+  </div>
+</section>
+  </main>
+  <script src="js/script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,307 @@
+@font-face {
+  font-family: 'Noto Serif KR';
+  src: url('../fonts/NotoSerifKR-VariableFont_wght.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+}
+/* 01. Fonts and base */
+@font-face {
+  font-family: 'EB Garamond';
+  src: url('../fonts/EBGaramond-VariableFont_wght.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Diphylleia';
+  src: url('../fonts/Diphylleia-Regular.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+:root {
+  --background: #000000;
+  --foreground: #f5f5f5;
+  --accent: #f63637;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--background); color: var(--foreground); }
+.site { max-width: 1920px; width: 100%; margin-inline: auto; }
+
+/* 02. Shared 1920 x 1080 panels, scaled proportionally */
+.panel {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: var(--background);
+  container-type: inline-size;
+  overflow: hidden;
+  isolation: isolate;
+}
+.ornaments { position: absolute; inset: 0; pointer-events: none; }
+.ornament { position: absolute; display: block; height: auto; }
+.corner { width: 24.9cqw; }
+.top-left { top: -7.55cqw; left: -7.55cqw; }
+.top-right { top: -7.55cqw; right: -7.55cqw; }
+.bottom-left { bottom: -7.55cqw; left: -7.55cqw; }
+.bottom-right { bottom: -7.55cqw; right: -7.55cqw; }
+.center { width: 33.1cqw; top: -8.6cqw; left: 50%; transform: translateX(-50%); }
+.pattern { width: 40.2cqw; top: -5.715cqw; }
+.pattern-left { left: 5.7cqw; }
+.pattern-right { right: 5.7cqw; }
+.panel-header {
+  position: absolute;
+  z-index: 2;
+  top: 2.552cqw; /* 49px */
+  left: 50%;
+  transform: translateX(-50%);
+  width: 13.49cqw; /* 259px */
+  height: 1.25cqw; /* 24px */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #000;
+  white-space: nowrap;
+}
+.panel-header span {
+  font-family: 'EB Garamond', serif;
+  font-weight: 700;
+  font-size: 1.042cqw; /* 20px */
+  line-height: 1;
+}
+
+/* 03. First panel: 3 x 2 image gallery */
+.eye-grid {
+  position: absolute;
+  top: 10.6cqw;
+  left: 50%;
+  transform: translateX(-50%);
+  display: grid;
+  grid-template-columns: repeat(3, 17.8cqw);
+  grid-template-rows: repeat(2, 17.8cqw);
+  column-gap: 2.24cqw; /* 43px */
+  row-gap: 2.24cqw; /* 43px */
+}
+.eye-item { display: flex; align-items: center; justify-content: center; min-width: 0; min-height: 0; }
+.eye-item img { width: 100%; height: 100%; object-fit: contain; display: block; }
+
+/* 04. Second panel: title, text and category links */
+.intro-content { position: absolute; inset: 0; text-align: center; }
+.intro-content h1 {
+  position: absolute;
+  top: calc(11.9cqw - 32 * 100cqw / 1920);
+  left: 0; width: 100%;
+  margin: 0;
+  font-family: 'EB Garamond', serif;
+  font-size: 3.125cqw; /* 60px */
+  line-height: 1.15;
+  font-weight: 700;
+}
+.intro-content h2 {
+  position: absolute;
+  top: calc(17.9cqw - 32 * 100cqw / 1920);
+  left: 0; width: 100%;
+  margin: 0;
+  font-family: 'Diphylleia', serif;
+  font-size: 1.875cqw; /* 36px */
+  line-height: 1.4;
+  font-weight: 400;
+}
+.intro-description {
+  position: absolute;
+  top: calc(24.65cqw - 32 * 100cqw / 1920);
+  left: 0; width: 100%;
+  margin: 0;
+  font-family: 'Diphylleia', serif;
+  font-size: 1.458cqw; /* 28px */
+  line-height: 1.85;
+  font-weight: 400;
+}
+.category-nav {
+  position: absolute;
+  bottom: calc(132 * 100cqw / 1920);
+  left: calc(487 * 100cqw / 1920);
+  display: flex;
+  gap: calc(16 * 100cqw / 1920);
+}
+.category-nav a {
+  width: calc(299 * 100cqw / 1920);
+  height: calc(170 * 100cqw / 1920);
+  flex: none;
+  padding: 0;
+  border: 0;
+  background: transparent url('../images/chat.png') center / 100% 100% no-repeat;
+  color: var(--accent);
+  text-decoration: none;
+  font-family: 'EB Garamond', serif;
+  font-size: calc(22 * 100cqw / 1920); /* 22px */
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+}
+.category-nav a:focus-visible { outline: 2px solid var(--foreground); outline-offset: 4px; }
+
+/* 05. Scroll story: 기존 패널의 내부 레이아웃은 유지 */
+.scroll-story {
+  position: relative;
+  height: 200vh;
+}
+.sticky-screen {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  height: min(100vh, 56.25vw);
+  overflow: hidden;
+  background: #000;
+  container-type: inline-size;
+  isolation: isolate;
+}
+.story-panels {
+  position: absolute;
+  inset: 0;
+  transform: translate3d(0, 0, 0);
+  will-change: transform;
+}
+.story-panels > .panel {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 1;
+}
+.story-panels > .intro-panel { top: 100%; }
+.story-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+}
+.story-overlay .panel-header { z-index: 6; }
+/* 헤더와 장식은 고정, 아래 콘텐츠의 링크만 클릭 가능 */
+
+/* 06. Fixed black top bar: behind ornaments/header, above scrolling panels */
+.story-overlay .fixed-top-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4.427083cqw; /* 85px at 1920px width */
+  background: #000000;
+  z-index: 0;
+}
+.story-overlay .ornaments { z-index: 1; }
+.story-overlay .panel-header { z-index: 2; }
+
+/* 07. Nazar — independent static panels; all coordinates in 1920px design units */
+.nazar-panel { --u: calc(100cqw / 1920); }
+.nazar-panel .nazar-photo { position:absolute; left:calc(var(--x)*var(--u)); top:calc(var(--y)*var(--u)); width:calc(var(--w)*var(--u)); height:calc(var(--h)*var(--u)); overflow:hidden; }
+.nazar-photo img { position:absolute; display:block; max-width:none; }
+.nazar-backdrop { position:absolute; left:50%; transform:translateX(-50%); top:calc(247*var(--u)); width:calc(1460*var(--u)); height:calc(713*var(--u)); background:#222; }
+.nazar-nav { position:absolute; top:calc(132*var(--u)); left:calc((230 - 5 * 176 / 299)*var(--u)); display:flex; gap:0; }
+.nazar-button { width:calc(176*var(--u)); height:calc(100*var(--u)); border:0; background:transparent url('../images/chat.png') center / 100% 100% no-repeat; color:#f63637; font:700 calc(14*var(--u))/1 'EB Garamond',serif; display:flex; align-items:center; justify-content:center; padding:0; }
+.nazar-active { color:#f63637; }
+.nazar-intro { position:absolute; top:calc(132*var(--u)); right:calc((230 - 5 * 176 / 299)*var(--u)); }
+.nazar-caption { position:absolute; left:calc(230*var(--u)); bottom:calc(88*var(--u)); margin:0; font:400 calc(16*var(--u))/1 'Diphylleia',serif; color:#f5f5f5; }
+.nazar-caption strong { font-family:'EB Garamond',serif; font-weight:700; }
+/* 08. Nazar detail */
+.nazar-detail h2 { position:absolute; top:calc(193*var(--u)); left:0; width:100%; text-align:center; margin:0; font:700 calc(48*var(--u))/1.15 'EB Garamond',sans-serif; }
+.nazar-description { position:absolute; left:calc(1082*var(--u)); top:calc(409*var(--u)); width:calc(620*var(--u)); font:400 calc(20*var(--u))/1.7 'Diphylleia',serif; color:#f5f5f5; }
+.nazar-description p { margin:0 0 calc(34*var(--u)); }
+.nazar-description p + p { text-indent:calc(12*var(--u)); }
+.nazar-next { position:absolute; right:calc(378*var(--u)); bottom:calc(66*var(--u)); }
+/* Shared ornament assets contain transparent margins. Existing panel styles stay unchanged. */
+.nazar-panel .pattern { top:calc(-105.5*var(--u)); }
+
+/* 09. 재사용 가능한 상세 화면 그룹 (03–04, 05–06 ...) */
+.detail-story { height: var(--story-length, 200vh); }
+.detail-story .sticky-screen { height: min(100vh, 56.25vw, 1080px); }
+.detail-story .story-panels > .panel:nth-child(2) { top: 100%; }
+.detail-story .story-panels > .panel { opacity: 1; }
+/* PNG의 투명 여백을 포함한 기존 장식 크기 유지. 보이는 패턴 상단만 18px로 조정. */
+.detail-story .story-overlay .pattern { top: -5.715cqw; }
+.detail-story .story-overlay .pattern-left { left: 5.7cqw; }
+.detail-story .story-overlay .pattern-right { right: 5.7cqw; }
+/* 실제로 보이는 PNG 영역 기준: 투명 여백을 보정한 303/222/515px 장식 */
+.scroll-story .corner { width:27.42866cqw; }
+.scroll-story .top-left { top:-8.32cqw; left:-8.32cqw; }
+.scroll-story .top-right { top:-8.32cqw; right:-8.32cqw; }
+.scroll-story .bottom-left { bottom:-8.32cqw; left:-8.32cqw; }
+.scroll-story .bottom-right { bottom:-8.32cqw; right:-8.32cqw; }
+.scroll-story .story-overlay .pattern { width:40.9505cqw; top:-5.8614cqw; }
+.scroll-story .story-overlay .pattern-left { left:5.601cqw; }
+.scroll-story .story-overlay .pattern-right { right:5.601cqw; }
+
+.scroll-story .corner { height:26.2409cqw; }
+.scroll-story .top-left, .scroll-story .top-right { top:-8.474cqw; }
+.scroll-story .bottom-left, .scroll-story .bottom-right { bottom:-8.474cqw; }
+.scroll-story .story-overlay .pattern { height:16.458333cqw; top:-5.729167cqw; }
+
+/* 클릭 전 상세 그룹은 레이아웃에서 제외 */
+.detail-story[hidden] { display: none !important; }
+
+/* Intro is removed from scroll layout after entering a detail group. */
+.scroll-story[hidden] { display: none !important; }
+
+/* 10. 재사용 가능한 크롭 이미지 전환 */
+.crop-gallery .crop-trigger { cursor: pointer; }
+.crop-gallery .crop-trigger:focus-visible { outline: 2px solid #f63637; outline-offset: 3px; }
+.crop-gallery .crop-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transform: scale(0.96);
+  transform-origin: center;
+  pointer-events: none;
+  transition-property: opacity, transform;
+  transition-duration: var(--crop-duration, 0.95s);
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--crop-delay, 0s);
+}
+.crop-gallery.is-cropped .crop-overlay { opacity: 1; transform: scale(1); }
+
+/* 11. Ojo de Dios: only group-specific layout overrides */
+#ojo-de-dios .nazar-backdrop { left:calc(270*var(--u)); transform:none; }
+#ojo-de-dios .nazar-nav, #ojo-de-dios .nazar-caption { left:calc(270*var(--u)); }
+#ojo-de-dios .nazar-intro { right:calc(185*var(--u)); }
+#ojo-de-dios .nazar-description { left:calc(1113*var(--u)); }
+#ojo-de-dios .nazar-next { right:calc(378*var(--u)); }
+#ojo-title span { font-family:'Noto Serif KR','Noto Serif CJK KR','Songti SC','Batang',serif; }
+
+/* 12. Horus / Providence: shared layout matching Ojo */
+:is(#horus, #surveillance) .nazar-backdrop { left:calc(270*var(--u)); transform:none; }
+:is(#horus, #surveillance) .nazar-nav, :is(#horus, #surveillance) .nazar-caption { left:calc(270*var(--u)); }
+:is(#horus, #surveillance) .nazar-intro { right:calc(185*var(--u)); }
+:is(#horus, #surveillance) .nazar-description { left:calc(1113*var(--u)); }
+:is(#horus, #surveillance) .nazar-next { right:calc(378*var(--u)); }
+:is(#horus-title, #surveillance-title) span { font-family:'Noto Serif KR','Noto Serif CJK KR','Songti SC','Batang',serif; }
+
+/* 13. Argus / Medusa: shared detail layout */
+:is(#argus, #destruction) .nazar-backdrop { left:calc(270*var(--u)); transform:none; }
+:is(#argus, #destruction) .nazar-nav, :is(#argus, #destruction) .nazar-caption { left:calc(270*var(--u)); }
+:is(#argus, #destruction) .nazar-intro { right:calc(185*var(--u)); }
+:is(#argus, #destruction) .nazar-description { left:calc(1113*var(--u)); }
+:is(#argus, #destruction) .nazar-next { right:calc(378*var(--u)); }
+:is(#argus-title, #destruction-title) span { font-family:'Noto Serif KR','Noto Serif CJK KR','Songti SC','Batang',serif; }
+
+/* Requested Korean headings and uncropped initial gallery state */
+.intro-content h2, #nazar-title span { font-family: "Noto Serif KR", serif; font-weight: 700; }
+
+/* Intro eye decorations: full PNG bounds, 1920px design coordinates. */
+.intro-eye { position:absolute; top:calc(137 * 100cqw / 1920); width:calc(207 * 100cqw / 1920); height:auto; pointer-events:none; }
+.intro-eye-left { left:calc(405 * 100cqw / 1920); }
+.intro-eye-right { right:calc(405 * 100cqw / 1920); }
+/* Panel 03 matches panel 05 without changing panel 04. */
+#protection .crop-gallery .nazar-backdrop { left:calc(270*var(--u)); transform:none; }
+#protection .crop-gallery .nazar-nav, #protection .crop-gallery .nazar-caption { left:calc(270*var(--u)); }
+#protection .crop-gallery .nazar-intro { right:calc(185*var(--u)); }
+
+/* Orbit: keep the central PNG clickable and above moving images. */
+.crop-gallery.orbit-layer .crop-trigger { z-index: 2; }
+.crop-gallery.orbit-layer .nazar-photo:not(.crop-trigger) { will-change: transform; pointer-events: none; }
